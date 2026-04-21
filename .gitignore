@@ -1,0 +1,32 @@
+# Node
+node_modules/
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Java
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+config.py
+email_agent.db
+问题梳理.md
+末日生存物资清单.txt 
+
+
+
+product_docs/
+.venv/
+attachments/
+
+
+test.py
+PdfMerger.py
